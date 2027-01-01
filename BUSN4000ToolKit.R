@@ -1,5 +1,19 @@
 # BUSN 4000 Tool Kit
-# V1.04 - 03/30/2026 - SPR 2026
+# V1.05 - 12/30/2026 - FALL 2026
+
+
+# ================================================================================
+# ================================================================================
+
+
+
+# Display x to d decimal places (half rounds up, away from zero); returns x unrounded
+dec <- function(x, d = 3) {
+  p   <- 10^d
+  out <- sign(x) * floor(abs(x) * p + 0.5 + 1e-8) / p
+  print(formatC(out, format = "f", digits = d), quote = FALSE, right = TRUE)
+  invisible(x)
+}
 
 
 # ================================================================================
